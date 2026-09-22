@@ -1,8 +1,7 @@
 # Week 01
 ## Field Notes
 
-[Week 01 Field Notes](Week-01)
-
+[[Week 01 Field Notes]]
 ## HTML Experiment
 [HTML Experiment](https://editor.p5js.org/sc10968/sketches/2KEDehCWe)
 
@@ -12,7 +11,7 @@
 # Week 02
 ## Field Notes
 
-[Week 02 Field Notes](Week-02)
+[[Week 02 Field Notes]]
 
 ## HTML Experiment
 [HTML Experiment](https://editor.p5js.org/sc10968/sketches/Ch5Trf9kN)
