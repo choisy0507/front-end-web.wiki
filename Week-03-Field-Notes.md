@@ -2,11 +2,11 @@
 
 This week, I used the same pizza page and created two different visual readings using CSS. I kept the content the same and changed the visual language through color, typography, spacing, scale, and contrast.
 
-<img width="466" height="620" alt="Quiet" src="https://github.com/user-attachments/assets/fb666139-e770-427c-90d3-7ba8b44645ce" />
+<img width="552" height="572" alt="Quiet" src="https://github.com/user-attachments/assets/3b21ef94-4aca-4cc4-9a5a-12571e8ded44" />
 
 For the Quiet version, I used a light beige background, muted colors, serif type, and more empty space. I also kept the text and button relatively small and simple. I wanted the page to feel calm, clean, and less demanding.
 
-<img width="565" height="567" alt="Urgent" src="https://github.com/user-attachments/assets/782abcda-ee14-46f0-9b35-9322024dfd1a" />
+<img width="552" height="572" alt="Urgent" src="https://github.com/user-attachments/assets/caad44d9-e2fc-4431-b2bd-a332113b318e" />
 
 For the Urgent version, I used a bright red background, strong contrast, large bold text, tighter spacing, and thick borders. I wanted the page to feel immediate and more like a warning or urgent advertisement.
 
