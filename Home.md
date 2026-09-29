@@ -29,4 +29,4 @@
 [Urgent Version](https://github.com/choisy0507/front-end-web/blob/main/week-03/urgent.css)
 
 ## Inspired
-[Aesop]()
+[LEGO Kids](https://kids.lego.com/en-us)
