@@ -30,3 +30,14 @@
 
 ## Inspired
 [LEGO Kids](https://kids.lego.com/en-us)
+
+# Week 04
+## Field Notes
+
+[[Week 04 Field Notes]]
+
+## CSS Experiment
+[Q](https:)
+
+## Inspired
+[L](https:)
