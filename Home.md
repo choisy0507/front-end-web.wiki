@@ -36,7 +36,7 @@
 
 [[Week 04 Field Notes]]
 
-## Arrange Your World
+## Arranging the World
 [Code](https://github.com/choisy0507/front-end-web/tree/main/week-04/arrange-the-world)
 
 ## Inspired
