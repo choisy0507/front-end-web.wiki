@@ -36,8 +36,8 @@
 
 [[Week 04 Field Notes]]
 
-## CSS Experiment
-[Q](https:)
+## Arrange Your World
+[Code](https://github.com/choisy0507/front-end-web/tree/main/week-04/arrange-the-world)
 
 ## Inspired
 [L](https:)
