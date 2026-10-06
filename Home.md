@@ -40,4 +40,4 @@
 [Code](https://github.com/choisy0507/front-end-web/tree/main/week-04/arrange-the-world)
 
 ## Inspired
-[L](https:)
+[Apple iPhone](https://www.apple.com/iphone/)
