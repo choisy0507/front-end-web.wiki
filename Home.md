@@ -25,8 +25,8 @@
 [[Week 03 Field Notes]]
 
 ## CSS Experiment
-[Quiet Version](https://github.com/choisy0507/front-end-web/blob/main/week-03/quiet.css)
-[Urgent Version](https://github.com/choisy0507/front-end-web/blob/main/week-03/urgent.css)
+- [Quiet Version](https://github.com/choisy0507/front-end-web/blob/main/week-03/quiet.css)
+- [Urgent Version](https://github.com/choisy0507/front-end-web/blob/main/week-03/urgent.css)
 
 ## Inspired
 [LEGO Kids](https://kids.lego.com/en-us)
@@ -48,6 +48,6 @@
 [[Week 05 Field Notes]]
 
 ## Midterm Presentation Slides
-[Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/Midterm%20Presentation.pdf)
-[Presentation Slides (Figma)](https://www.figma.com/design/j23z2H3gjlN24ch0v68Cux/Midterm-Presentation?node-id=0-1&t=rzJPnXdzILyPTceP-1)
+- [Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/Midterm%20Presentation.pdf)
+- [Presentation Slides (Figma)](https://www.figma.com/design/j23z2H3gjlN24ch0v68Cux/Midterm-Presentation?node-id=0-1&t=rzJPnXdzILyPTceP-1)
 - [Presentation Notes](https://github.com/choisy0507/front-end-web/blob/main/Presentation%20Notes.pdf)
