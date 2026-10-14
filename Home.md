@@ -47,8 +47,6 @@
 
 [[Week 05 Field Notes]]
 
-## Arranging the World
-[Code](https://github.com/choisy0507/front-end-web/tree/main/week-04/arrange-the-world)
-
-## Inspired
-[Apple iPhone](https://www.apple.com/iphone/)
+## Midterm Presentation Slides
+[Presentation Slides (PDF)](https://www.figma.com/design/j23z2H3gjlN24ch0v68Cux/Midterm-Presentation?node-id=0-1&t=rzJPnXdzILyPTceP-1)
+[Presentation Slides (Figma)](https://github.com/choisy0507/front-end-web/blob/main/Midterm%20Presentation.pdf)
