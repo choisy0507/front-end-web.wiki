@@ -53,7 +53,7 @@
 - [Presentation Notes](https://github.com/choisy0507/front-end-web/blob/main/Presentation%20Notes.pdf)
 
 ## Midterm Design Mockup
-- [Design Mockup(Figma)](https://www.figma.com/design/5rpj2Fa46oYGeBRta3dZfP/The-Language-of-Scent?node-id=0-1&t=nMXAZMwKM65hfsjS-1)
+- [Design Mockup (Figma)](https://www.figma.com/design/5rpj2Fa46oYGeBRta3dZfP/The-Language-of-Scent?node-id=0-1&t=nMXAZMwKM65hfsjS-1)
 
 # Week 06
 ## Field Notes
