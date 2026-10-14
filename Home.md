@@ -51,3 +51,6 @@
 - [Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/Midterm%20Presentation.pdf)
 - [Presentation Slides (Figma)](https://www.figma.com/design/j23z2H3gjlN24ch0v68Cux/Midterm-Presentation?node-id=0-1&t=rzJPnXdzILyPTceP-1)
 - [Presentation Notes](https://github.com/choisy0507/front-end-web/blob/main/Presentation%20Notes.pdf)
+
+## Midterm Design Mockup
+- [Design Mockup(Figma)](https://www.figma.com/design/5rpj2Fa46oYGeBRta3dZfP/The-Language-of-Scent?node-id=0-1&t=nMXAZMwKM65hfsjS-1)
