@@ -1,1 +1,5 @@
 ## Field Notes
+
+This week, we learned how websites can respond to different screen sizes and user interactions. We looked at responsive design, media queries, hover effects, transitions, and animations. I learned that responsive design is not just about making everything smaller. Sometimes elements need to be rearranged depending on the available space.
+
+I went back to my solar system project from last week and worked on how it behaves when the browser gets smaller. Since I used absolute positioning for the planets, their positions did not automatically adjust well to different screen sizes. I added a media query for screens smaller than 700px and changed the height of the solar system area from 750px to 1000px. I also adjusted the positions of the Sun and planets to give them more space. This helped me understand how a layout that works on a larger screen may need different positioning on a smaller screen. I also added a hover effect to the planets using 'transform: scale(1.2)' and 'transition: transform 0.3s'. This makes each planet grow slightly when the mouse moves over it, instead of changing size suddenly. 
