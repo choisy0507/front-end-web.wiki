@@ -48,5 +48,5 @@
 [[Week 05 Field Notes]]
 
 ## Midterm Presentation Slides
-[Presentation Slides (PDF)](https://www.figma.com/design/j23z2H3gjlN24ch0v68Cux/Midterm-Presentation?node-id=0-1&t=rzJPnXdzILyPTceP-1)
-[Presentation Slides (Figma)](https://github.com/choisy0507/front-end-web/blob/main/Midterm%20Presentation.pdf)
+[Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/Midterm%20Presentation.pdf)
+[Presentation Slides (Figma)](https://www.figma.com/design/j23z2H3gjlN24ch0v68Cux/Midterm-Presentation?node-id=0-1&t=rzJPnXdzILyPTceP-1)
