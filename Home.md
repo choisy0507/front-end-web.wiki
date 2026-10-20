@@ -57,3 +57,5 @@
 
 # Week 06
 ## Field Notes
+
+[[Week 06 Field Notes]]
