@@ -61,5 +61,4 @@
 [[Week 06 Field Notes]]
 
 ## Midterm Website
-[Published Website] (https://choisy0507.github.io/few-mid/)
-
+[Published Website](https://choisy0507.github.io/few-mid/)
