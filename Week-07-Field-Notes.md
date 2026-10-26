@@ -1,3 +1,5 @@
 ## Field Notes
 
-My 
+This week, I made a little wardrobe with doors that open and close when clicked. I used HTML and CSS to create the wardrobe and the items inside. With JavaScript, I used getElementById() to select each door, addEventListener() to detect clicks, and variables to track whether each door was open or closed.
+
+My original idea was a drawer inspired by the one in my room, but I had trouble making the inside look realistic when the drawer was pulled out. So I switched to a wardrobe with two doors that open sideways. I also struggled with making the clothes and hangers look like they were actually hanging. I asked ChatGPT for help and used SVG and CSS clip-path to create their shapes. I adjusted their positions several times and experimented with the door rotation angles to make the opening movement look more natural.
