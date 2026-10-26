@@ -62,3 +62,12 @@
 
 ## Midterm Website
 [Published Website](https://choisy0507.github.io/few-mid/)
+
+# Week 07
+## Field Notes
+
+[[Week 07 Field Notes]]
+
+## Midterm Website
+[JavaScript Experiment](https://github.com/choisy0507/front-end-web/tree/main/week-07/first-javascript
+)
