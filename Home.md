@@ -8,6 +8,7 @@
 ## Inspired
 [Google Arts & Culture](https://artsandculture.google.com/)
 
+
 # Week 02
 ## Field Notes
 
@@ -18,6 +19,7 @@
 
 ## Inspired
 [Zara](https://www.zara.com/us/)
+
 
 # Week 03
 ## Field Notes
@@ -31,6 +33,7 @@
 ## Inspired
 [LEGO Kids](https://kids.lego.com/en-us)
 
+
 # Week 04
 ## Field Notes
 
@@ -41,6 +44,7 @@
 
 ## Inspired
 [Apple iPhone](https://www.apple.com/iphone/)
+
 
 # Week 05
 ## Field Notes
@@ -55,6 +59,7 @@
 ## Midterm Design Mockup
 - [Design Mockup (Figma)](https://www.figma.com/design/5rpj2Fa46oYGeBRta3dZfP/The-Language-of-Scent?node-id=0-1&t=nMXAZMwKM65hfsjS-1)
 
+
 # Week 06
 ## Field Notes
 
@@ -66,6 +71,7 @@
 
 ## Midterm Website
 [Published Website](https://choisy0507.github.io/few-mid/)
+
 
 # Week 07
 ## Field Notes
