@@ -60,12 +60,12 @@
 
 [[Week 06 Field Notes]]
 
-## Midterm Website
-[Published Website](https://choisy0507.github.io/few-mid/)
-
 ## Updated Midterm Presentation
 - [Updated Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/week-06/Midterm%20Presentation_v2.pdf)
 - [Updated Presentation Notes (PDF)](https://github.com/choisy0507/front-end-web/blob/main/week-06/Presentation%20Notes_v2.pdf)
+
+## Midterm Website
+[Published Website](https://choisy0507.github.io/few-mid/)
 
 # Week 07
 ## Field Notes
