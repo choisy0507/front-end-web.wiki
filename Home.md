@@ -47,7 +47,7 @@
 
 [[Week 05 Field Notes]]
 
-## Midterm Presentation Slides
+## Midterm Presentation
 - [Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/Midterm%20Presentation.pdf)
 - [Presentation Slides (Figma)](https://www.figma.com/design/j23z2H3gjlN24ch0v68Cux/Midterm-Presentation?node-id=0-1&t=rzJPnXdzILyPTceP-1)
 - [Presentation Notes](https://github.com/choisy0507/front-end-web/blob/main/Presentation%20Notes.pdf)
@@ -62,6 +62,10 @@
 
 ## Midterm Website
 [Published Website](https://choisy0507.github.io/few-mid/)
+
+## Updated Midterm Presentation
+- [Updated Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/week-06/Midterm%20Presentation_v2.pdf)
+- [Updated Presentation Notes (PDF)](https://github.com/choisy0507/front-end-web/blob/main/week-06/Presentation%20Notes_v2.pdf)
 
 # Week 07
 ## Field Notes
