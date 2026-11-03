@@ -81,3 +81,11 @@
 ## Midterm Website
 [JavaScript Experiment](https://github.com/choisy0507/front-end-web/tree/main/week-07/first-javascript
 )
+
+
+# Week 08
+## Field Notes
+
+[[Week 08 Field Notes]]
+
+## Midterm Website
