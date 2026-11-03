@@ -88,4 +88,5 @@
 
 [[Week 08 Field Notes]]
 
-## Midterm Website
+## Extend Your Collection
+[Code] (https://github.com/choisy0507/front-end-web/tree/main/week-08)
