@@ -3,3 +3,5 @@ Previously, I was more familiar with writing content directly in HTML and using 
 
 When I asked a friend to try the website without explaining how to use it, they weren't sure which elements were clickable. Based on that feedback, I used CSS hover and transform to make the cards move slightly upward when the mouse is over them. I wanted to make it clear that the cards were clickable through a small movement rather than adding instructions.
 Through this assignment, I gained a clearer understanding of how a webpage can change what it displays based on data and user interactions, instead of simply showing content written in advance.
+
+[Website](https://choisy0507.github.io/front-end-web/week-08/)
