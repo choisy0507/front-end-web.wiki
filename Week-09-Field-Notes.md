@@ -1,1 +1,16 @@
-ㅇ
+For this week's project, I used the scent descriptors from my existing fragrance website to create an interactive comparison page. I wanted users to choose two descriptors and understand their differences and connections in a more intuitive and visual way, since it can be difficult to understand how scents differ just by reading descriptions.
+
+At first, I wanted to compare descriptors that seemed similar, so I tried connecting those that shared the same fragrance notes. However, I realized that descriptors connected to the same note are not necessarily similar. Some comparisons didn't really make sense, and limiting the options to only similar descriptors also left too few combinations.
+Instead of using similarity as the only standard, I decided to organize the comparisons into different types of relationships: Overlap, Broad vs. Specific, Contrast, and Different Qualities. I reviewed each pair individually and wrote explanations based on how the two descriptors relate, rather than treating every connection as a measure of similarity.
+
+I also changed how users select the descriptors. Initially, I planned to let users choose from a few predefined pairs, but I felt that this didn't fit the direction of my website, where users should be able to explore the scents they are interested in. However, allowing users to freely combine any two descriptors created another problem because I hadn't prepared comparisons for every combination.
+To solve this, I made the interaction work in two steps. Users first select a descriptor, and only the descriptors with available comparisons become active in the second step. Once both are selected, the Compare button becomes available. I used radio inputs, JavaScript events, conditions, and DOM updates to make this work.
+
+At first, the comparison results relied mainly on written descriptions, but I felt that this didn't make the differences much easier to understand. So I added short key characteristics and familiar everyday smell examples, and moved the longer definitions into a More details section.
+I also wanted to express each descriptor visually through abstract shapes and textures. At first, I wasn't sure how to turn these sensory impressions into visuals using code. So I described how I wanted each scent to look and feel, and used AI to help translate those ideas into visual elements through code, almost like vibe coding. The AI generated SVG shapes using the drawScent() function. I reviewed the code and the visuals to understand how they worked and used them in my project. I also made the diagrams change depending on the relationship between the two descriptors.
+
+When I tested the website with friends without giving them instructions, they were able to complete the two step selection without much difficulty. However, after viewing the comparison results and scrolling down, several people seemed unsure of what to do next. Although there was a button to change the comparison at the top, it wasn't easy to find from the bottom of the page. I plan to add a Back or Clear button near the bottom so users can easily start another comparison.
+
+There are still descriptors without available comparisons, so I would like to continue reviewing their relationships and expanding the data.
+
+[Website](https://choisy0507.github.io/front-end-web/week-09/)
