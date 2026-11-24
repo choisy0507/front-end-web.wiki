@@ -109,7 +109,7 @@
 
 [[Week 10 Field Notes]]
 
-## A Page That Responds
-- [Code](https://github.com/choisy0507/front-end-web/tree/main/week-09)
+## Stories from Elsewhere
+- [Code](https://github.com/choisy0507/front-end-web/tree/main/week-10)
 
-- [Website](https://choisy0507.github.io/front-end-web/week-09/)
+- [Website](https://choisy0507.github.io/front-end-web/week-10/)
