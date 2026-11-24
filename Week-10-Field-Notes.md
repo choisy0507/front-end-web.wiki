@@ -6,4 +6,4 @@ While testing, I noticed something I hadn't expected. Exchange rates aren't publ
 
 I also found that when there was no change, the result said ₩0 more, so I added a No change message. I noticed that the previous result stayed on the screen after changing the currency, so I made it disappear when an input changed. I also rounded the converted amounts before calculating the difference, so the numbers on the screen would match.
 
-**Website:** https://choisy0507.github.io/front-end-web/week-10/
+[Website](https://choisy0507.github.io/front-end-web/week-10/)
