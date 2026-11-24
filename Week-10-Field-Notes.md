@@ -1,1 +1,9 @@
-ㅇ
+This week, I created a website that compares exchange rates between two dates. Users can choose a currency pair, an amount, and a past date to see how much the same amount converts to on that date and on the latest available date. I used the Frankfurter API to get historical and recent exchange rates, and JavaScript to calculate the converted amounts, their difference, and the percentage change.
+
+As an international student, I check exchange rates often, so a simple currency converter was the first idea that came to mind for this assignment. But I thought showing just one number wouldn't tell much of a story, so I changed the idea to comparing two dates. I chose Frankfurter because it doesn't require an API key, works directly in the browser, and provides historical exchange rates. I also decided to use only ECB reference rates to keep the data source consistent. Rather than adding more data and features, I wanted users to clearly understand what they were comparing. So I kept the design simple and focused on showing the two converted amounts and their difference.
+
+While testing, I noticed something I hadn't expected. Exchange rates aren't published every day, so when I selected a weekend date, the API returned Friday's rate instead. I decided to display the actual date of the rate to avoid confusion. I also noticed that when I compared the amount with one year ago, it had decreased, but when I compared it with three years ago, it had increased. This showed me how choosing a different date could tell a different story, even when comparing the same amount. I also added messages for loading, errors, and missing data.
+
+I also found that when there was no change, the result said ₩0 more, so I added a No change message. I noticed that the previous result stayed on the screen after changing the currency, so I made it disappear when an input changed. I also rounded the converted amounts before calculating the difference, so the numbers on the screen would match.
+
+**Website:** https://choisy0507.github.io/front-end-web/week-10/
