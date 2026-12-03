@@ -123,3 +123,13 @@
 - [Code](https://github.com/choisy0507/front-end-web/tree/main/week-11)
 
 - [Website](https://choisy0507.github.io/front-end-web/week-11/)
+
+# Week 12
+## Field Notes
+
+[[Week 12 Field Notes]]
+
+## A Story from Data
+- [Code](https://github.com/choisy0507/front-end-web/tree/main/week-11)
+
+- [Website](https://choisy0507.github.io/front-end-web/week-11/)
