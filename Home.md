@@ -129,7 +129,7 @@
 
 [[Week 12 Field Notes]]
 
-## A Story from Data
-- [Code](https://github.com/choisy0507/front-end-web/tree/main/week-11)
-
-- [Website](https://choisy0507.github.io/front-end-web/week-11/)
+## Final Presentation
+- [Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/Midterm%20Presentation.pdf)
+- [Presentation Slides (Figma)](https://www.figma.com/design/j23z2H3gjlN24ch0v68Cux/Midterm-Presentation?node-id=0-1&t=rzJPnXdzILyPTceP-1)
+- [Presentation Notes](https://github.com/choisy0507/front-end-web/blob/main/Presentation%20Notes.pdf)
