@@ -138,7 +138,7 @@
 [[Week 13 Field Notes]]
 
 ## Updated Final Presentation
-[Updated Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/week-06/Midterm%20Presentation_v2.pdf)
+[Updated Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/week-13/FEW_Final%20Presentation.pdf)
 
 ## Final Website
 [Published Website](https://choisy0507.github.io/few-final/)
