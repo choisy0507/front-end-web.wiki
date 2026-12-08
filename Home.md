@@ -130,11 +130,15 @@
 [[Week 12 Field Notes]]
 
 ## Final Presentation
-- [Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/week-12/FEW_Week13_Design%20Presentation.pdf)
+[Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/week-12/FEW_Week13_Design%20Presentation.pdf)
 
 # Week 13
 ## Field Notes
 
 [[Week 13 Field Notes]]
 
-## Final Presentation
+## Updated Final Presentation
+[Updated Presentation Slides (PDF)](https://github.com/choisy0507/front-end-web/blob/main/week-06/Midterm%20Presentation_v2.pdf)
+
+## Final Website
+[Published Website](https://choisy0507.github.io/few-final/)
